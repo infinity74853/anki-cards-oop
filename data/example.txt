@@ -1,0 +1,3 @@
+good morning:доброе утро
+good night:спокойной ночи
+thank you:спасибо

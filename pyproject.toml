@@ -6,16 +6,20 @@ build-backend = "setuptools.build_meta"
 name = "anki"
 version = "0.0.1"
 authors = [
-	{ name="Это вы!", email="author@example.com" }
+    { name="Это вы!", email="author@example.com" }
 ]
 description = "Игра Карты Anki"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
-	"pytest"
+    "requests",
+    "mypy"
 ]
 
+[project.optional-dependencies]
+dev = [
+    "pytest"
+]
 
 [project.scripts]
 anki = "anki.main:main"
-
